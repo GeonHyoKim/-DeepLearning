@@ -158,7 +158,7 @@
 
 <br>
 
-![deep1](https://github.com/user-attachments/assets/7f51236f-6a16-4d61-a837-efe145376f77)
+![deep1](assets/deep1.png)
 ![deep2](https://github.com/user-attachments/assets/6beb0aa1-9549-49f4-9102-44d942a17854)
 ![deep3](https://github.com/user-attachments/assets/988ed5dd-a520-4bf4-b337-34ea8370a6a7)
 ![deep4](https://github.com/user-attachments/assets/b3ae5395-cf2e-4ef8-b2ab-e9e348d889ed)
